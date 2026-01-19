@@ -340,6 +340,7 @@ _Let the user add multiple tags in a single input_
 - [react-awesome-stars-rating](https://github.com/fedoryakubovich/react-awesome-stars-rating) - [demo](https://react-awesome-stars-rating.herokuapp.com/) - The star rating component with accessibility.
 - [react-star-rating-input](https://github.com/ikr/react-star-rating-input) - React.js component for entering 0-5 (or more) stars.
 - [react-star-rating](https://github.com/cameronroe/react-star-rating) - A simple star rating component built with React.
+- [react-feedback-surveys](https://github.com/feedback-tools-platform/react-feedback-surveys) - Lightweight survey widgets (NPS, CSAT, CES) with emoji, stars, numbers, and thumbs styles.
 
 #### Drag and Drop
 
